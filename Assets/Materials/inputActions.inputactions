@@ -1,0 +1,34 @@
+{
+    "name": "inputActions",
+    "maps": [
+        {
+            "name": "New action map",
+            "id": "84018dba-7106-42f4-85a7-3b75b0421051",
+            "actions": [
+                {
+                    "name": "Move",
+                    "type": "Value",
+                    "id": "ccd5b924-9d00-4a3e-bdaa-6a5a975fae53",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "f1eeb8bc-df31-4cc2-820b-886ebe803b10",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
